@@ -1,0 +1,25 @@
+{
+  "project": "BigBasket Cancellations Audit & Grounded Assistant",
+  "scope": {
+    "region": "AP & Telangana",
+    "period_1": "2026-08-01 to 2026-09-30",
+    "period_2": "2026-10-01 to 2026-11-30",
+    "min_reliable_orders": 20
+  },
+  "reconciliation": {
+    "raw": 0,
+    "duplicates_removed": 0,
+    "quarantined": 0,
+    "clean": 0,
+    "difference": 0
+  },
+  "metrics": {
+    "delivered_orders": 0,
+    "cancelled_orders": 0,
+    "cancellation_rate_pct": 0.0,
+    "delivered_revenue": 0,
+    "mean_order_value": 0,
+    "median_order_value": 0
+  },
+  "status": "pending_sql_execution"
+}

@@ -1,0 +1,15 @@
+orders_raw.csv
+ops.db
+__pycache__/
+*.pyc
+*.pyo
+*.db
+*.csv
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.ipynb
+.DS_Store
+Thumbs.db
